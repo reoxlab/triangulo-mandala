@@ -1,0 +1,5 @@
+numpy>=2.0
+matplotlib>=3.9
+pillow>=11.0
+pygments>=2.18
+pytest>=8.0
