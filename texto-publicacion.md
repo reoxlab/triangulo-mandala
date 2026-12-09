@@ -18,7 +18,6 @@ En nuestra simulación medida en Python (`L = 1`, `n = 20`):
 
 Simulado íntegramente en Python (`triangulo.py` + `render.py` con Matplotlib/Pillow/FFmpeg) y música propia sintetizada en Python bajo dominio público (CC0 1.0).
 
-Inspirado en Codematrixvishal («Triangle Mandala»): https://www.facebook.com/reel/3145776042259738/
 
 Reox Lab · @reoxlab
 

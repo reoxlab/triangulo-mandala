@@ -4,8 +4,6 @@ Simulación geométrica y renderizado en **Python** del «Triángulo Mandala»
 (*string art* de 6 secciones) en formato vertical 9:16 (`45,0 s`, `1080 × 1920`,
 `30 fps`) con audio propio CC0 1.0 y las mediciones matemáticas en pantalla.
 
-Inspirado en Codematrixvishal («Triangle Mandala»):
-https://www.facebook.com/reel/3145776042259738/
 
 **Simulado con Python**
 
@@ -30,7 +28,7 @@ https://www.facebook.com/reel/3145776042259738/
 - [`audio.py`](audio.py): síntesis aditiva estéreo propia en Python bajo licencia **CC0 1.0 Universal** (`44 100 Hz`, RMS `0,1251`), sincronizada con las 5 fases y panoramizada según la posición de cada sección.
 - [`render.py`](render.py): renderizador Matplotlib (`Agg` + `LineCollection`) + Pillow + Pygments + FFmpeg hacia [`video/triangulo-mandala-9x16-v100.mp4`](video/triangulo-mandala-9x16-v100.mp4).
 - [`tests/test_triangulo_mandala.py`](tests/test_triangulo_mandala.py): `11` pruebas con `pytest` verificando las 10 exigencias de [`SPEC.md`](SPEC.md), píxeles de color/huecos negros y docstrings en español.
-- [`texto-publicacion.md`](texto-publicacion.md): borrador del texto de publicación en español con las mediciones verificadas y el enlace al reel original.
+- [`texto-publicacion.md`](texto-publicacion.md): borrador del texto de publicación en español con las mediciones verificadas.
 
 ## Parámetros del vídeo final
 

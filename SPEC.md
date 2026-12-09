@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Replicar en Python el «Triangle Mandala» de Codematrixvishal (reel de
+Replicar en Python el «Triangle Mandala» (
 Facebook 3145776042259738, 6 dic 2026, 19 s) y mejorarlo con la
 matemática en pantalla: un triángulo equilátero grande dividido en 4
 triángulos de lado mitad, el central subdividido en 3, y cada una de
@@ -30,7 +30,6 @@ deja un hueco triangular negro en su centro.
   dos partes inferiores del centro (amarillo-verde-naranja y
   azul-rosa-naranja). Las dos primeras secciones ya están completas
   a los 0:04; los tiempos de las tres últimas fases son aproximados
-  (~0:11–0:19), inferidos por el orden del bucle.
 - Colores por sección (aproximaciones visuales, no valores publicados
   por el autor): superior cian/turquesa #00C8E8 a azul; abajo-izquierda
   amarillo #FFD400 a naranja #FF7A00 y rojo-naranja; abajo-derecha
@@ -39,7 +38,6 @@ deja un hueco triangular negro en su centro.
   centro-abajo-derecha azul, rosa y naranja. Contornos blancos para
   el triángulo grande y las divisiones principales, gris claro para
   la «Y» central; fondo negro puro; líneas de color de grosor fino
-  (~2 px en pantalla).
 - En pantalla SOLO aparece «Triangle Mandala»: ninguna fórmula,
   número, eje ni etiqueta en ningún fotograma. El pie tampoco trae
   cifras: solo la descripción en inglés y 5 hashtags.
@@ -112,8 +110,6 @@ llena el cuadro 9:16.
   implementada, sin ajustar al objetivo).
 - Coordenadas medidas de los puntos medios y del centroide del
   triángulo central invertido.
-- Crédito en pantalla y en el texto: inspirado en Codematrixvishal,
-  con el enlace al reel original.
 
 ## Tests (pytest, en verde)
 
@@ -141,5 +137,4 @@ llena el cuadro 9:16.
 - Commit en `dev` y push a `origin/dev`; informe con HEAD, tests,
   md5 del vídeo y números medidos.
 - Repo Gitea: https://git.reoxlab.com/fpena/triangulo-mandala
-  (privado, rama `dev`). Origen: Codematrixvishal,
-  https://www.facebook.com/reel/3145776042259738/
+  (privado, rama `dev`). Origen:
